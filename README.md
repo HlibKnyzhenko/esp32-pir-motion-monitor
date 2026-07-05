@@ -29,3 +29,10 @@ A standalone motion detection and security monitoring system built with **ESP32*
 3. Make sure the `ssd1306.py` library is uploaded to your board.
 4. Copy the code from `main.py` and run it.
 5. Stand still for 10 seconds during calibration, then move your hand to test!
+
+
+## Project Setup
+![Hardware Setup](photo_2026-07-05_12-58-46.jpg)
+
+## Logs and Output
+![Thonny IDE Shell](photo_2026-07-05_12-58-54.jpg)
